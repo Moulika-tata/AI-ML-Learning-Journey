@@ -1,201 +1,142 @@
-# 🚀 AI/ML Learning Journey
+# 👋 Hi, I'm Tata Moulika
 
-Welcome to my **AI/ML Learning Journey!**
+### Aspiring AI/ML Engineer | Python | Machine Learning | Deep Learning | Generative AI
 
-This repository documents my continuous learning, coding practice, technical concepts, hands-on exercises, and projects as I work toward becoming an **AI/ML Engineer**.
+I'm passionate about building intelligent applications and solving real-world problems using Artificial Intelligence and Machine Learning.
 
-I believe in learning by doing, strengthening fundamentals, solving real-world problems, and building practical AI applications.
-
-This repository serves as my technical learning journal and portfolio, where I share my progress and everything I learn along the way.
+I have a background in Artificial Intelligence and Machine Learning and enjoy continuously improving my technical skills through hands-on coding, practical projects, and exploring emerging AI technologies.
 
 ---
 
-## 🎯 My Learning Goals
+## 🚀 About Me
 
-My goal is to develop strong technical skills in:
+- 🎓 B.Tech in Artificial Intelligence and Machine Learning – NRI Institute of Technology.
+- 💻 Interested in Machine Learning, Deep Learning, NLP, and Generative AI.
+- 🧠 Practising Python programming, Data Structures and Algorithms, and problem-solving.
+- 🔍 Exploring Large Language Models (LLMs), AI applications, and intelligent systems.
+- 📚 Continuously learning and documenting my technical progress through GitHub.
 
-- Python Programming
-- Data Structures and Algorithms (DSA)
-- Mathematics and Statistics for Machine Learning
-- Data Analysis and Data Visualization
+**Career Goal:** To grow as an AI/ML Engineer and contribute to developing practical, impactful AI solutions.
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+
+- Python
+- SQL
+
+**AI & Machine Learning**
+
+- Artificial Intelligence
 - Machine Learning
 - Deep Learning
 - Natural Language Processing (NLP)
-- Generative AI and Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- AI Agents and AI Engineering
-- Model Deployment and MLOps
+- Generative AI
+- Large Language Models (LLMs)
+
+**Libraries & Frameworks**
+
+- NumPy
+- Pandas
+- Scikit-learn
+- TensorFlow
+- Keras
+- NLTK
+- Hugging Face Transformers
+
+**Tools & Platforms**
+
+- Git & GitHub
+- Visual Studio Code
+- Jupyter Notebook
+- Google Colab
+- REST APIs
 
 ---
 
-## 📚 Learning Roadmap
+## 📚 My Learning Journey
 
-### 🐍 1. Python Programming
+I use this repository to document my practical learning, coding exercises, and progress in AI and Machine Learning.
+
+### Python Programming
 
 - Python fundamentals
-- Variables and data types
-- Operators and conditional statements
-- Loops and functions
+- Conditional statements and loops
+- Functions
 - Object-Oriented Programming
 - Exception handling
-- File handling
-- Modules and packages
-- NumPy
-- Pandas
+- Problem-solving
 
-### 🧠 2. Data Structures and Algorithms
+### Data Structures & Algorithms
 
-- Time and space complexity
 - Arrays and strings
-- Lists, tuples, sets, and dictionaries
-- Searching algorithms
-- Sorting algorithms
-- Recursion
+- Searching and sorting
 - Hash maps
 - Two pointers
 - Sliding window
-- Problem-solving patterns
+- Recursion
+- Problem-solving practice
 
-### 📐 3. Mathematics and Statistics
-
-- Linear algebra
-- Vectors and matrices
-- Probability
-- Descriptive statistics
-- Mean, median, and mode
-- Variance and standard deviation
-- Correlation and covariance
-- Calculus fundamentals
-- Statistics for Machine Learning
-
-### 📊 4. Data Analysis
+### Data Analysis
 
 - NumPy
 - Pandas
 - Data cleaning
-- Missing value handling
-- Duplicate removal
-- Data transformation
-- Exploratory Data Analysis (EDA)
-- Matplotlib
-- Seaborn
-- Data visualization
+- Data manipulation
+- Exploratory Data Analysis
 
-### 🤖 5. Machine Learning
+### Machine Learning
 
-- Introduction to Machine Learning
-- Supervised and unsupervised learning
-- Linear Regression
-- Logistic Regression
-- K-Nearest Neighbors
-- Decision Trees
-- Random Forest
-- Support Vector Machines
-- Naive Bayes
-- Clustering
+- Data preprocessing
 - Feature engineering
-- Feature scaling
-- Model evaluation
-- Hyperparameter tuning
+- Supervised learning
+- Unsupervised learning
+- Model training and evaluation
 - Scikit-learn
 
-### 🧬 6. Deep Learning
+### Deep Learning & Generative AI
 
 - Neural networks
-- Perceptrons
-- Activation functions
-- Forward propagation
-- Backpropagation
-- Loss functions
-- Optimizers
-- TensorFlow
-- Keras
-- PyTorch
-- Convolutional Neural Networks (CNNs)
-
-### 📝 7. Natural Language Processing
-
-- Text preprocessing
-- Tokenization
-- Stop-word removal
-- Stemming and lemmatization
-- Bag of Words
-- TF-IDF
-- Word embeddings
-- RNN and LSTM
-- Attention mechanism
-- Transformer architecture
-- Hugging Face Transformers
-
-### ✨ 8. Generative AI and LLMs
-
-- Generative AI fundamentals
+- TensorFlow and Keras
+- Natural Language Processing
+- Transformers
 - Large Language Models
-- Prompt Engineering
-- LLM APIs
-- Embeddings
-- Vector databases
-- Semantic search
 - Retrieval-Augmented Generation (RAG)
-- LangChain
-- LangGraph
-- AI-powered applications
 
-### 🏗️ 9. AI Engineering
-
-- AI application architecture
-- FastAPI
-- REST APIs
-- Database integration
-- MySQL
-- ChromaDB
-- FAISS
-- AI Agents
-- Workflow automation
-- Streamlit
-- Git and GitHub
-- Docker
-- Model deployment
-- MLOps fundamentals
+*This learning roadmap is continuously evolving as I explore new concepts and technologies.*
 
 ---
 
-## 🛠️ Technologies and Tools
+## 💡 Featured Projects
 
-| Category | Technologies |
-|---|---|
-| Programming | Python |
-| Data Analysis | NumPy, Pandas |
-| Visualization | Matplotlib, Seaborn |
-| Database | SQL, MySQL |
-| Machine Learning | Scikit-learn |
-| Deep Learning | TensorFlow, Keras, PyTorch |
-| NLP | NLTK, Hugging Face |
-| Generative AI | LLMs, Prompt Engineering |
-| AI Frameworks | LangChain, LangGraph |
-| Vector Databases | FAISS, ChromaDB |
-| Backend | FastAPI |
-| Application Development | Streamlit |
-| Version Control | Git, GitHub |
-| Deployment | Docker, Cloud Platforms |
+### 1. AI Hospital Management System
 
----
+- Developing an AI-powered hospital management application.
+- Implementing patient management, appointments, billing, and medical records.
+- Working with backend APIs and database integration.
+- Exploring AI chatbot functionality.
 
-## 💻 Projects
+**Technologies:** Python, Flask, FastAPI, SQLite, REST APIs
 
-I use practical projects to apply concepts and improve my development skills.
+🔗 [https://github.com/Moulika-tata/AI-Hospital-System](https://github.com/Moulika-tata/AI-Hospital-System)
 
-Projects will be added here as I build and complete them.
+### 2. Movie Recommendation System
 
-Examples of projects I have worked on:
+- Developed a content-based recommendation engine.
+- Used TF-IDF vectorization and cosine similarity.
+- Performed data preprocessing using Pandas and NumPy.
 
-- AI Hospital Management System
-- AI Smart Study Assistant
-- Book Recommendation System
-- Movie Recommendation System
-- Twitter Sentiment Analysis
-- AI Stock Market Research
-- Customer Churn Prediction
+**Technologies:** Python, Scikit-learn, Pandas, NumPy
+
+🔗 [https://github.com/Moulika-tata/Movie_recommendation_system](https://github.com/Moulika-tata/Movie_recommendation_system)
+
+### 3. Other AI/ML Projects
+
+Explore my GitHub repositories for additional machine learning, recommendation system, NLP, and AI experiments.
+
+🔗 [https://github.com/Moulika-tata?tab=repositories](https://github.com/Moulika-tata?tab=repositories)
 
 ---
 
@@ -204,98 +145,39 @@ Examples of projects I have worked on:
 ```text
 AI-ML-Learning-Journey/
 │
-├── Python/
-├── DSA/
-├── Mathematics/
-├── Data-Analysis/
-├── Machine-Learning/
-├── Deep-Learning/
-├── NLP/
-├── Generative-AI/
-├── AI-Engineering/
-├── Projects/
-│
 ├── Day-01/
 ├── Day-02/
 ├── Day-03/
 ├── Day-04/
 ├── Day-05/
+├── Day_06/
 │
 └── README.md
 ```
 
-*The folder structure will grow as I organize and expand my learning materials.*
+Each learning folder contains relevant notebooks, coding exercises, explanations, and practice problems.
 
 ---
 
-## 📈 Learning Progress
+## 🎯 Current Focus
 
-I document my learning through daily notebooks, practical exercises, and GitHub updates.
-
-| Learning Area | Progress |
-|---|---|
-| Python Programming | In Progress |
-| DSA | In Progress |
-| Mathematics | Upcoming |
-| Data Analysis | In Progress |
-| Machine Learning | Upcoming |
-| Deep Learning | Upcoming |
-| NLP | Upcoming |
-| Generative AI | Upcoming |
-| AI Engineering | Upcoming |
-| Projects | Ongoing |
+- Strengthening Python and DSA fundamentals.
+- Improving problem-solving skills.
+- Practising data analysis with Pandas and NumPy.
+- Building practical Machine Learning projects.
+- Exploring Deep Learning, NLP, and Generative AI.
+- Improving my understanding of AI engineering.
 
 ---
 
-## 📅 My Learning Workflow
-
-I follow a consistent learning process:
-
-1. **Learn** — Understand new concepts.
-2. **Understand** — Study the logic and fundamentals.
-3. **Code** — Implement concepts using Python.
-4. **Practice** — Solve coding problems and exercises.
-5. **Build** — Apply knowledge through practical projects.
-6. **Document** — Maintain learning notes and notebooks.
-7. **Share** — Update GitHub and share my learning journey on LinkedIn.
-
----
-
-## 🎯 My Career Objective
-
-My objective is to become an **AI/ML Engineer** with strong foundations in programming, Machine Learning, Deep Learning, and Generative AI.
-
-I aim to:
-
-- Develop strong problem-solving skills.
-- Build and evaluate Machine Learning models.
-- Develop intelligent AI applications.
-- Create LLM-powered and RAG-based systems.
-- Build and deploy end-to-end AI projects.
-- Develop a strong technical portfolio.
-- Continuously improve through practical learning.
-
----
-
-## 💡 Learning Philosophy
-
-**Consistency over perfection. Learning by doing. Building through practice.**
-
-Every concept I learn, every problem I solve, and every project I build brings me one step closer to my goal.
-
-This is not a time-limited challenge. It is my continuous journey of learning, experimenting, building, and growing in Artificial Intelligence and Machine Learning.
-
----
-
-## 🔗 Connect With Me
+## 🤝 Connect With Me
 
 - **GitHub:** [Moulika-tata](https://github.com/Moulika-tata)
-- **LinkedIn:** https://www.linkedin.com/in/tata-moulika077/.
+- **LinkedIn:** [https://www.linkedin.com/](https://www.linkedin.com/)
+- **Email:** [tatamoulika077@gmail.com](mailto\:tatamoulika077@gmail.com)
 
 ---
 
 ⭐ Thank you for visiting my repository!
 
-**Learn. Practice. Build. Grow.** 🚀
-
-#ArtificialIntelligence #MachineLearning #Python #DeepLearning #DataScience #GenerativeAI #LLM #AIEngineer
+I'm always open to learning, collaborating, and building interesting AI/ML projects.
