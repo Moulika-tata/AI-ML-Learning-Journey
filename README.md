@@ -120,7 +120,7 @@ I use this repository to document my practical learning, coding exercises, and p
 
 **Technologies:** Python, Flask, FastAPI, SQLite, REST APIs
 
-🔗 [https://github.com/Moulika-tata/AI-Hospital-System](https://github.com/Moulika-tata/AI-Hospital-System)
+ 🔗 [AI Hospital Management System](https://github.com/Moulika-tata/AI-Hospital-Management-System)
 
 ### 2. Movie Recommendation System
 
@@ -173,10 +173,14 @@ Each learning folder contains relevant notebooks, coding exercises, explanations
 ## 🤝 Connect With Me
 
 - **GitHub:** [Moulika-tata](https://github.com/Moulika-tata)
-- **LinkedIn:** [https://www.linkedin.com/](https://www.linkedin.com/)
-- **Email:** [tatamoulika077@gmail.com](mailto\:tatamoulika077@gmail.com)
+- **LinkedIn:** [Tata Moulika](https://www.linkedin.com/in/tata-moulika077/)
+- **Email:** [tatamoulika077@gmail.com](mailto:tatamoulika077@gmail.com)
 
 ---
+
+⭐ Thank you for visiting my repository!
+
+I'm always open to learning, collaborating, and building interesting AI/ML projects.
 
 ⭐ Thank you for visiting my repository!
 
