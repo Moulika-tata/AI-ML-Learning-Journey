@@ -1,164 +1,99 @@
-# Prime Numbers in Python
+# Python Problem Solving & Pandas Data Analysis
 
 ## 🎯 Learning Overview
 
-This notebook focuses on understanding prime numbers and implementing prime-number programs using Python.
+This section covers Python problem-solving with prime numbers and practical data analysis using Pandas and Matplotlib.
 
-### Learning Objectives
+## 📚 Topics Covered
 
-- Understand factors and prime numbers.
-- Learn how to use the modulo (`%`) operator.
-- Identify prime and composite numbers.
-- Implement a basic prime number checker.
-- Optimize prime checking using square roots.
-- Understand `break`, `continue`, and `for...else`.
-- Generate prime numbers within a range.
-- Count and calculate the sum of prime numbers.
-- Find the next prime number using a `while` loop.
+### 1. Python — Prime Numbers
 
----
+- Understanding prime and composite numbers.
+- Finding factors using the modulo (`%`) operator.
+- Implementing a basic prime number checker.
+- Optimizing prime checking using square roots.
+- Understanding `break`, `continue`, and `for...else`.
+- Generating prime numbers within a range.
+- Counting and calculating the sum of prime numbers.
+- Finding the next prime number using a `while` loop.
 
-## 🔢 1. Understanding Prime Numbers
+**Key concept:** Checking divisors only up to the square root reduces unnecessary iterations.
 
-A prime number is a number greater than 1 that has exactly two factors: 1 and itself.
+### 2. Pandas — Data Analysis
 
-**Examples:**
-- 2 – Prime
-- 3 – Prime
-- 5 – Prime
-- 7 – Prime
-- 9 – Not Prime
+- Using `groupby()` to group data.
+- Performing aggregation with `sum()`, `mean()`, `count()`, `min()`, and `max()`.
+- Combining DataFrames using `merge()`.
+- Understanding Inner, Left, Right, and Outer joins.
+- Creating pivot tables using `pivot_table()`.
+- Answering business questions using employee sales data.
 
-**Important points:**
-- 1 is neither prime nor composite.
-- 2 is the smallest prime number.
-- 2 is the only even prime number.
+### 3. Exploratory Data Analysis (EDA)
 
----
+Practised the following EDA steps:
 
-## 🧮 2. Modulo Operator
+- Understanding dataset shape and structure.
+- Inspecting columns and data types.
+- Generating statistical summaries.
+- Checking missing values.
+- Checking duplicate records.
+- Analyzing numerical and categorical columns.
+- Identifying patterns and business insights.
 
-Learned how the modulo (`%`) operator returns the remainder after division.
+### 4. Data Visualization
 
-Examples:
-- `10 % 2` → 0
-- `10 % 3` → 1
-- `15 % 3` → 0
+Used **Matplotlib** to create visualizations and understand:
 
-The modulo operator is useful for checking whether a number is divisible by another number.
+- Total sales by department.
+- Average employee experience by department.
 
----
+## 📊 Mini Project — Employee Sales Analysis
 
-## 🐍 3. Prime Number Checker
+Performed exploratory analysis on an employee dataset containing 10 records and 5 columns.
 
-Implemented a Python program to:
+**Analysis performed:**
+- Compared total and average sales by department.
+- Identified the highest-performing employee.
+- Counted employees in each department.
+- Analyzed employee experience.
+- Compared sales by gender.
+- Identified the highest and lowest sales values.
 
-1. Take a number as input.
-2. Check whether the number is less than or equal to 1.
-3. Check divisibility using a loop.
-4. Identify whether the number is prime or not prime.
+**Key findings:**
+- Sales department generated the highest total sales: 125,000.
+- IT department generated 123,000 in total sales.
+- HR department generated 58,000 in total sales.
+- Average sales per employee: 30,600.
+- Average employee experience: 3.7 years.
+- No missing values or duplicate records were found.
 
-### Optimized Prime Checking
+## 🛠️ Libraries Used
 
-Learned to improve prime checking by checking divisors only up to the square root of the number.
+- Python
+- Pandas
+- Matplotlib
 
-**Formula:**
-
-`int(number ** 0.5) + 1`
-
-This reduces unnecessary iterations and improves efficiency.
-
----
-
-## 🔁 4. Break and Continue
-
-| Concept | Purpose |
-|---|---|
-| `break` | Stops the loop immediately |
-| `continue` | Skips the current iteration and moves to the next one |
-
-Practiced both statements with Python `for` loops.
-
----
-
-## 🔍 5. For...Else in Python
-
-Learned how the `else` block works with a `for` loop.
-
-- The `else` block executes when the loop finishes normally.
-- If `break` executes, the loop's `else` block is skipped.
-- Used this concept to implement prime-number checking.
-
----
-
-## 📊 6. Prime Numbers Within a Range
-
-Used nested loops to find prime numbers between 1 and a given number.
-
-**Practical exercise:** Printed all prime numbers between 1 and 50.
-
-Also practiced:
-- Counting prime numbers within a range.
-- Calculating the sum of prime numbers.
-
----
-
-## 🔄 7. Finding the Next Prime Number
-
-Implemented a program using a `while` loop to find the next prime number after a given input.
-
-The program:
-1. Takes a number from the user.
-2. Initializes the next candidate number.
-3. Checks whether the candidate is prime.
-4. Moves to the next candidate if it is not prime.
-5. Prints the next prime number.
-
-**Example:**
-
-Input: `34`
-
-Output: `Next prime: 37`
-
----
-
-## 📝 Practice Exercises
-
-1. Check whether a number is prime.
-2. Print all prime numbers between 1 and 100.
-3. Count prime numbers between 1 and 100.
-4. Calculate the sum of prime numbers between 1 and 50.
-5. Find the next prime number after a user-entered number.
-
----
-
-## 🔑 Key Learnings
-
-- Understood prime numbers and their factors.
-- Practiced the modulo operator for divisibility checks.
-- Implemented basic and optimized prime-number algorithms.
-- Improved loop control using `break` and `continue`.
-- Understood Python's `for...else` statement.
-- Practiced nested loops and mathematical problem-solving.
-- Used counters and accumulators to count and sum prime numbers.
-- Applied `while` loops to find the next prime number.
-
----
-
-## 📂 Repository File
+## 📂 Notebooks
 
 | Notebook | Description |
 |---|---|
-| `Day_06_prime_numbers.ipynb` | Prime numbers, optimized checking, loops, and practice exercises |
+| [Day 6 — Prime Numbers](Day_06_prime_numbers.ipynb) | Prime checking, optimization, loops, and problem-solving exercises. |
+| [Day 6 — Pandas Analysis](Day_06_pandas_analysis.ipynb) | GroupBy, aggregation, merging, pivot tables, EDA, and visualization. |
 
----
+## 🔑 Key Learnings
 
-## 🚀 Learning Status
+- Improved logical thinking through prime-number problems.
+- Practised writing optimized Python programs.
+- Learned how to group and summarize real-world data using Pandas.
+- Understood how to combine datasets using different joins.
+- Practised answering business questions through data analysis.
+- Learned how EDA helps understand data before machine learning.
+- Used visualizations to communicate data insights.
 
-**Topics covered:** Prime Numbers, Modulo Operator, Loop Control, `for...else`, and Prime Number Algorithms.
+## 🚀 Current Focus
 
-Continuing to strengthen Python fundamentals, logical thinking, and problem-solving skills as I work toward becoming an AI/ML Engineer.
+Strengthening Python problem-solving, Data Analysis, and Machine Learning fundamentals through consistent hands-on practice.
 
 **Learn. Practice. Build. Grow.** 🚀
 
-#Python #PrimeNumbers #ProblemSolving #Programming #DSA #AI #MachineLearning
+#Python #Pandas #DataAnalysis #EDA #Matplotlib #ProblemSolving #MachineLearning
