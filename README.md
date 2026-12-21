@@ -181,7 +181,3 @@ Each learning folder contains relevant notebooks, coding exercises, explanations
 ⭐ Thank you for visiting my repository!
 
 I'm always open to learning, collaborating, and building interesting AI/ML projects.
-
-⭐ Thank you for visiting my repository!
-
-I'm always open to learning, collaborating, and building interesting AI/ML projects.
