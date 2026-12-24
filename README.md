@@ -4,7 +4,7 @@
 
 I'm passionate about building intelligent applications and solving real-world problems using Artificial Intelligence and Machine Learning.
 
-I have a background in Artificial Intelligence and Machine Learning and enjoy continuously improving my technical skills through hands-on coding, practical projects, and exploring emerging AI technologies.
+I enjoy continuously improving my technical skills through hands-on coding, practical projects, data analysis, problem-solving, and exploring emerging AI technologies.
 
 ---
 
@@ -12,7 +12,8 @@ I have a background in Artificial Intelligence and Machine Learning and enjoy co
 
 - 🎓 B.Tech in Artificial Intelligence and Machine Learning – NRI Institute of Technology.
 - 💻 Interested in Machine Learning, Deep Learning, NLP, and Generative AI.
-- 🧠 Practising Python programming, Data Structures and Algorithms, and problem-solving.
+- 🧠 Practising Python programming, Object-Oriented Programming, Data Structures and Algorithms, and problem-solving.
+- 📊 Strengthening my data analysis skills using NumPy and Pandas.
 - 🔍 Exploring Large Language Models (LLMs), AI applications, and intelligent systems.
 - 📚 Continuously learning and documenting my technical progress through GitHub.
 
@@ -22,12 +23,12 @@ I have a background in Artificial Intelligence and Machine Learning and enjoy co
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
+### Programming Languages
 
 - Python
 - SQL
 
-**AI & Machine Learning**
+### AI & Machine Learning
 
 - Artificial Intelligence
 - Machine Learning
@@ -36,17 +37,18 @@ I have a background in Artificial Intelligence and Machine Learning and enjoy co
 - Generative AI
 - Large Language Models (LLMs)
 
-**Libraries & Frameworks**
+### Libraries & Frameworks
 
 - NumPy
 - Pandas
+- Matplotlib
 - Scikit-learn
 - TensorFlow
 - Keras
 - NLTK
 - Hugging Face Transformers
 
-**Tools & Platforms**
+### Tools & Platforms
 
 - Git & GitHub
 - Visual Studio Code
@@ -58,18 +60,35 @@ I have a background in Artificial Intelligence and Machine Learning and enjoy co
 
 ## 📚 My Learning Journey
 
-I use this repository to document my practical learning, coding exercises, and progress in AI and Machine Learning.
+I use this repository to document my practical learning, coding exercises, assessments, technical notes, and progress in AI and Machine Learning.
 
-### Python Programming
+### 1. Python Programming
 
 - Python fundamentals
-- Conditional statements and loops
+- Variables and data types
+- Operators
+- Conditional statements
+- For loops and while loops
 - Functions
 - Object-Oriented Programming
 - Exception handling
-- Problem-solving
+- Number-based coding problems
+- Problem-solving and complexity analysis
 
-### Data Structures & Algorithms
+### 2. Object-Oriented Programming
+
+- Classes and objects
+- Constructors
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Abstraction
+- Association
+- Aggregation
+- Composition
+- Practical class design
+
+### 3. Data Structures & Algorithms
 
 - Arrays and strings
 - Searching and sorting
@@ -77,17 +96,35 @@ I use this repository to document my practical learning, coding exercises, and p
 - Two pointers
 - Sliding window
 - Recursion
-- Problem-solving practice
+- Time and space complexity
+- Coding interview preparation
 
-### Data Analysis
+### 4. Mathematics for AI/ML
+
+- Number systems
+- HCF and LCM
+- Fractions and decimals
+- Mathematical problem-solving
+- Foundations for Machine Learning
+
+### 5. Data Analysis
 
 - NumPy
 - Pandas
+- Matplotlib
+- Array manipulation
 - Data cleaning
-- Data manipulation
-- Exploratory Data Analysis
+- Missing-value handling
+- Duplicate removal
+- Data transformation
+- GroupBy and aggregation
+- DataFrame merging
+- Pivot tables
+- Exploratory Data Analysis (EDA)
+- Data visualization
+- Extracting insights from datasets
 
-### Machine Learning
+### 6. Machine Learning
 
 - Data preprocessing
 - Feature engineering
@@ -96,7 +133,7 @@ I use this repository to document my practical learning, coding exercises, and p
 - Model training and evaluation
 - Scikit-learn
 
-### Deep Learning & Generative AI
+### 7. Deep Learning & Generative AI
 
 - Neural networks
 - TensorFlow and Keras
@@ -105,7 +142,57 @@ I use this repository to document my practical learning, coding exercises, and p
 - Large Language Models
 - Retrieval-Augmented Generation (RAG)
 
-*This learning roadmap is continuously evolving as I explore new concepts and technologies.*
+*My learning roadmap continuously evolves as I explore new concepts and technologies.*
+
+---
+
+## 📂 Repository Learning Progress
+
+Each folder contains practical notebooks, coding exercises, technical explanations, and learning notes.
+
+| Folder | Learning Topics |
+|---|---|
+| [Day 01](Day-01/) | Python fundamentals, OOP foundations, AI/ML basics and number systems. |
+| [Day 02](Day-02/) | Python operators, encapsulation, NumPy basics and HCF/LCM. |
+| [Day 03](Day-03/) | Python practice, inheritance, NumPy exercises, fractions and decimals. |
+| [Day 04](Day-04/) | Python for loops, OOP polymorphism and Pandas basics. |
+| [Day 05](Day-05/) | Python while loops, OOP abstraction and Pandas data cleaning. |
+| [Day 06](Day_06/) | OOP relationships, prime numbers, Pandas analysis, EDA and visualization. |
+| [Day 07](Day_07/) | Python revision, coding assessments, NumPy and Pandas practical exercises. |
+
+---
+
+## 🏆 Learning & Assessment Highlights
+
+### Python Programming
+
+- Practised Python fundamentals and control flow.
+- Solved prime number, factorial, digit manipulation and number reversal problems.
+- Applied time and space complexity analysis.
+- Practised technical interview questions.
+
+### Python Revision Assessment
+
+| Assessment | Score | Accuracy |
+|---|---:|---:|
+| MCQ Test | 19/20 | 95% |
+| Coding Test | 5/5 | 100% |
+| **Overall** | **24/25** | **96%** |
+
+### NumPy & Pandas Assessment
+
+| Assessment | Result |
+|---|---:|
+| MCQ Test | 20/20 (100%) |
+| Practical Tasks | 10/10 completed |
+
+### Data Analysis Practice
+
+- Employee sales analysis.
+- Department-wise aggregation.
+- Data cleaning and transformation.
+- DataFrame merging and pivot tables.
+- Exploratory data analysis and visualization.
 
 ---
 
@@ -113,59 +200,103 @@ I use this repository to document my practical learning, coding exercises, and p
 
 ### 1. AI Hospital Management System
 
-- Developing an AI-powered hospital management application.
-- Implementing patient management, appointments, billing, and medical records.
-- Working with backend APIs and database integration.
-- Exploring AI chatbot functionality.
+An application project focused on hospital management and intelligent healthcare functionality.
+
+**Features and development areas:**
+
+- Patient management
+- Appointment management
+- Billing
+- Medical records
+- Backend API integration
+- Database integration
+- AI chatbot exploration
 
 **Technologies:** Python, Flask, FastAPI, SQLite, REST APIs
 
- 🔗 [AI Hospital Management System](https://github.com/Moulika-tata/AI-Hospital-Management-System)
+🔗 [View AI Hospital Management System](https://github.com/Moulika-tata/AI-Hospital-Management-System)
 
 ### 2. Movie Recommendation System
 
-- Developed a content-based recommendation engine.
-- Used TF-IDF vectorization and cosine similarity.
-- Performed data preprocessing using Pandas and NumPy.
+A content-based recommendation engine that recommends movies based on similarity between their textual features.
+
+**Key concepts:**
+
+- Text preprocessing
+- TF-IDF vectorization
+- Cosine similarity
+- Content-based recommendation
+- Data manipulation
 
 **Technologies:** Python, Scikit-learn, Pandas, NumPy
 
-🔗 [https://github.com/Moulika-tata/Movie_recommendation_system](https://github.com/Moulika-tata/Movie_recommendation_system)
+🔗 [View Movie Recommendation System](https://github.com/Moulika-tata/Movie_recommendation_system)
 
 ### 3. Other AI/ML Projects
 
-Explore my GitHub repositories for additional machine learning, recommendation system, NLP, and AI experiments.
+Explore my GitHub repositories for additional Machine Learning, recommendation systems, NLP, Generative AI, and intelligent application experiments.
 
-🔗 [https://github.com/Moulika-tata?tab=repositories](https://github.com/Moulika-tata?tab=repositories)
+🔗 [Explore All Repositories](https://github.com/Moulika-tata?tab=repositories)
 
 ---
 
-## 📂 Repository Structure
+## 📁 Repository Structure
 
 ```text
 AI-ML-Learning-Journey/
 │
 ├── Day-01/
+│   ├── Python Basics
+│   ├── OOP Foundations
+│   ├── AI/ML Basics
+│   └── Number Systems
+│
 ├── Day-02/
+│   ├── Python Operators
+│   ├── Encapsulation
+│   ├── NumPy Basics
+│   └── HCF and LCM
+│
 ├── Day-03/
+│   ├── Python Practice
+│   ├── Inheritance
+│   ├── NumPy Practice
+│   └── Fractions and Decimals
+│
 ├── Day-04/
+│   ├── For Loops
+│   ├── Polymorphism
+│   └── Pandas Basics
+│
 ├── Day-05/
+│   ├── While Loops
+│   ├── Abstraction
+│   └── Pandas Data Cleaning
+│
 ├── Day_06/
+│   ├── OOP Design Practice
+│   ├── Prime Numbers
+│   └── Pandas Analysis
+│
+├── Day_07/
+│   ├── Python Revision and Assessment
+│   └── NumPy and Pandas Assessment
 │
 └── README.md
 ```
-
-Each learning folder contains relevant notebooks, coding exercises, explanations, and practice problems.
 
 ---
 
 ## 🎯 Current Focus
 
 - Strengthening Python and DSA fundamentals.
-- Improving problem-solving skills.
-- Practising data analysis with Pandas and NumPy.
+- Improving coding speed and problem-solving skills.
+- Practising Object-Oriented Programming.
+- Improving data analysis with NumPy, Pandas and Matplotlib.
 - Building practical Machine Learning projects.
+- Strengthening mathematics for Machine Learning.
 - Exploring Deep Learning, NLP, and Generative AI.
+- Preparing for AI/ML technical interviews.
 - Improving my understanding of AI engineering.
 
 ---
@@ -181,3 +312,5 @@ Each learning folder contains relevant notebooks, coding exercises, explanations
 ⭐ Thank you for visiting my repository!
 
 I'm always open to learning, collaborating, and building interesting AI/ML projects.
+
+**Learn. Practice. Build. Grow.** 🚀
